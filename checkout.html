@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Burger Builder - Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo-img">
+      <img src="images/burger-logo.png" alt="burger">
+    </div>
+    <nav>
+      <a href="index.html">Burger Builder</a>
+      <a href="login.html">Orders</a>
+      <a href="index.html">Logout</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1>We hope it tastes well!</h1>
+    <div class="burger" id="finalBurger">
+      <div class="ingredient-bread-top"></div>
+      <div id="ingredientsList"></div>
+      <div class="ingredient-bread-bottom"></div>
+    </div>
+
+    <div class="Button">
+      <button class="Danger" onclick="cancelOrder()">Cancel</button>
+      <button class="Success" id="continueBtn" onclick="continueOrder()">Continue</button>
+    </div>
+
+    <div id="contactForm" class="contact-form" style="display:none;">
+      <h3>Enter your Contact Data</h3>
+      <input type="text" id="name" placeholder="Your Name" class="InputElement">
+      <input type="text" id="street" placeholder="Street" class="InputElement">
+      <input type="text" id="zip" placeholder="Zip Code" class="InputElement">
+      <input type="text" id="country" placeholder="Country" class="InputElement">
+      <input type="email" id="emailContact" placeholder="E-mail" class="InputElement">
+      <input list="orderOptions" id="orderType" placeholder="Fastest" class="InputElement">
+      <datalist id="orderOptions">
+        <option value="Fastest">Fastest</option>
+        <option value="Cheapest">Cheapest</option>
+      </datalist>
+      <div class="Button">
+        <button class="Success" onclick="submitOrder()">Order</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

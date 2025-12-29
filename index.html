@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Burger Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo-img">
+      <img src="images/burger-logo.png" alt="burger">
+    </div>
+    <nav>
+      <a href="index.html" class="active">Burger Builder</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <div class="burger" id="burger">
+      <div class="ingredient-bread-top"></div>
+      <p id="no-ingredients"><b>No Ingredients Added</b></p>
+      <div class="ingredient-bread-bottom"></div>
+    </div>
+
+    <div class="controls">
+      <p>Current price: <b>$<span id="price">3.00</span></b></p>
+      <div class="controls-btn">
+        <ul class="text">
+          <li>
+            <b>Lettuce</b>
+          </li>
+          <li>
+            <b>Bacon</b>
+          </li>
+          <li>
+            <b>Cheese</b>
+          </li>
+          <li>
+            <b>Meat</b>
+          </li>
+        </ul>
+        <ul class="BuildControl">
+          <li>
+            <button id="less-lettuce" class="less-btn" onclick="removeIngredient('lettuce')" disabled>Less</button>
+          </li>
+          <li>
+            <button id="less-bacon" class="less-btn" onclick="removeIngredient('bacon')" disabled>Less</button>
+          </li>
+          <li>
+            <button id="less-cheese" class="less-btn" onclick="removeIngredient('cheese')" disabled>Less</button>
+          </li>
+          <li>
+            <button id="less-meat" class="less-btn" onclick="removeIngredient('meat')" disabled>Less</button>
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <button class="more-btn" onclick="addIngredient('lettuce')">More</button>
+          </li>
+          <li>
+            <button class="more-btn" onclick="addIngredient('bacon')">More</button>
+          </li>
+          <li>
+            <button class="more-btn" onclick="addIngredient('cheese')">More</button>
+          </li>
+          <li>
+            <button class="more-btn" onclick="addIngredient('meat')">More</button>
+          </li>
+        </ul>
+      </div>
+      <button id="orderBtn" class="order-btn" onclick="goToLogin()" disabled>Sign up to order</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

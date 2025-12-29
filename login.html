@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Burger Builder - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo-img">
+      <img src="images/burger-logo.png" alt="burger">
+    </div>
+    <nav>
+      <a href="index.html">Burger Builder</a>
+      <a href="login.html" class="active">Login</a>
+    </nav>
+  </header>
+
+  <div class="login-box">
+    <p id="msg"></p>
+    <input type="email" id="email" placeholder="E-mail Address" class="InputElement">
+    <input type="password" id="password" placeholder="Password" class="InputElement">
+    <div class="login-buttons">
+      <button class="btn btn-submit" id="loginBtn" onclick="checkLogin()">SUBMIT</button>
+      <button class="btn btn-signin" id="toggleBtn" onclick="toggleText()">SIGNIN</button>
+    </div>
+  </div>
+
+  <div id="contactForm" style="display:none;">
+    <h3>Enter your Contact Data</h3>
+    <input type="text" id="name" placeholder="Your Name" class="InputElement"><br>
+    <input type="text" id="street" placeholder="Street" class="InputElement"><br>
+    <input type="text" id="zip" placeholder="Zip Code" class="InputElement"><br>
+    <input type="text" id="country" placeholder="Country" class="InputElement"><br>
+    <input type="email" id="emailContact" placeholder="E-mail" class="InputElement"><br>
+    <button class="OrderButton" onclick="submitOrder()">Fastest ORDER</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

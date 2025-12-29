@@ -1,0 +1,296 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #703b09;
+  color: white;
+  padding: 8px 20px;
+  display: flex;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 97%;
+  z-index: 1000;
+}
+
+.logo-img {
+  background-color: white;
+  border-radius: 5px;
+  padding: 6px;
+}
+
+header img {
+  width: 60px;
+}
+
+nav {
+  margin-left: auto;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+nav a.active {
+  background-color: #8f5c2c;
+  border-bottom: #40a4c8 4px solid;
+}
+
+nav a:hover {
+  background-color: #8f5c2c;
+  border-bottom: #40a4c8 4px solid;
+}
+
+.container {
+  text-align: center;
+  padding-top: 120px;
+}
+
+/* =============================
+   LOGIN PAGE
+============================= */
+.login-box {
+  width: 35%;
+  margin: 110px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 15px 0;
+  box-sizing: border-box;
+}
+
+.InputElement {
+  outline: none;
+  border: 1px solid #ccc;
+  background-color: white;
+  font: inherit;
+  padding: 6px 10px;
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.InputElement:focus {
+  outline: none;
+  background-color: #ccc;
+}
+
+.login-buttons {
+  display: flex;
+  flex-direction: column;
+}
+
+.btn {
+  background-color: transparent;
+  border: none;
+  color: white;
+  outline: none;
+  cursor: pointer;
+  font: inherit;
+  padding: 10px;
+  margin: 10px;
+  font-weight: bold;
+}
+
+.btn-submit {
+  color: #5C9210;
+}
+
+.btn-signin {
+  color: #944317;
+}
+
+/* BURGER BUILDER */
+
+.burger {
+  margin: 20px auto;
+  width: 350px;
+  text-align: center;
+}
+
+.ingredient-bread-top {
+  height: 70px;
+  margin: 2px 0;
+  background: #c25e22;
+  border-radius: 50% 50% 0 0;
+}
+
+.ingredient-bread-bottom {
+  height: 55px;
+  margin: 2px 0;
+  background: #c25e22;
+  border-radius: 0 0 30px 30px;
+}
+
+.ingredient-lettuce {
+  background: linear-gradient(#228c1d, #91ce50);
+  height: 25px;
+  margin: 2% auto;
+  border-radius: 20px;
+}
+
+.ingredient-bacon {
+  background: linear-gradient(#bf3813, #c45e38);
+  height: 10px;
+  margin: 2% auto;
+}
+
+.ingredient-cheese {
+  background: linear-gradient(#f4d004, #d6bb22);
+  height: 10px;
+  margin: 2% auto;
+  border-radius: 20px;
+}
+
+.ingredient-meat {
+  background: #7f3608;
+  height: 25px;
+  margin: 2% auto;
+  border-radius: 15px;
+}
+
+/* =============================
+   CONTROLS
+============================= */
+.controls {
+  margin-top: 200px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: #cf8f2e;
+}
+
+
+.controls-btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+}
+
+.controls-btn ul {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  list-style-type: none;
+  gap: 15px;
+}
+
+.text {
+  text-align: left;
+}
+
+.less-btn {
+  padding: 8px 25px;
+  background-color: #ac9980;
+  border: 1px solid #7e7365;
+  color: #ccc;
+  cursor: default;
+  font: inherit;
+}
+
+.more-btn {
+  background-color: #8f5e1e;
+  color: #fff;
+  padding: 8px 25px;
+  border: 1px solid #aa6817;
+  cursor: pointer;
+  font: inherit;
+}
+
+.more-btn:hover {
+  background-color: #99703F;
+}
+
+.order-btn {
+  background-color: #C7C6C6;
+  outline: none;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  color: #888888;
+  font-family: inherit;
+  font-size: 1.2em;
+  padding: 15px 30px;
+  text-transform: uppercase;
+  box-shadow: 2px 2px 2px #966909;
+  margin-top: 10px;
+}
+
+.order-btn:disabled {
+  cursor: not-allowed;
+}
+
+.OrderButton {
+  background-color: #DAD735;
+  outline: none;
+  cursor: pointer;
+  border: 1px solid #966909;
+  color: #966909;
+  font-family: inherit;
+  font-size: 1.2em;
+  padding: 15px 30px;
+  text-transform: uppercase;
+  box-shadow: 2px 2px 2px #966909;
+  margin-top: 10px;
+}
+
+.OrderButton:hover {
+  background-color: #A0DB41;
+}
+
+/* =============================
+   CHECKOUT PAGE
+============================= */
+.Button button {
+  background-color: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+  padding: 10px;
+  margin: 10px;
+  font-weight: bold;
+}
+
+.Button .Success {
+  color: #5C9210;
+}
+
+.Button .Danger {
+  color: #944317;
+}
+
+.contact-form {
+  padding: 20px;
+  border: 1px solid #eee;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  margin: 30px auto;
+  width: 35%;
+}
+
+.contact-form .Success{
+  color: #5C9210;
+}
+
+.inputElement {
+  margin: 10px 0;
+  padding: 8px;
+}
